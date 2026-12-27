@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "career-adapter",
+  "version": "0.1.0",
+  "description": "Job search help built on Career Adapter: tailor your resume to each posting, find openings that fit your saved career details, prepare for interviews and write follow-ups.",
+  "author": {
+    "name": "Career Adapter",
+    "email": "support@careeradapter.ai",
+    "url": "https://www.careeradapter.ai"
+  },
+  "homepage": "https://www.careeradapter.ai",
+  "license": "Proprietary",
+  "keywords": ["resume", "job search", "interview", "career"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Career Adapter",
+        "shortDescription": "Tailored resumes for every job",
+        "longDescription": "Career Adapter tailors your resume to each job posting and returns a formatted PDF. This plugin adds job search skills: check your fit for a posting and tailor your resume to it, find current openings that match your saved career details, prepare for an interview with a sourced company brief, plan a move into a new field, and write thank-you and follow-up notes.",
+        "developerName": "Career Adapter",
+        "category": "Productivity",
+        "capabilities": [
+          "Tailor your resume to a job posting and get a formatted PDF",
+          "Find current openings that match your saved career details",
+          "Prepare for an interview with a sourced company brief",
+          "Plan a move into a new field and tailor your resume for it",
+          "Write thank-you and follow-up notes after interviews"
+        ],
+        "composerIcon": "assets/icon.png",
+        "logo": "assets/logo.svg",
+        "websiteURL": "https://www.careeradapter.ai",
+        "privacyPolicyURL": "https://www.careeradapter.ai/privacy-policy",
+        "termsOfServiceURL": "https://www.careeradapter.ai/terms-of-service",
+        "defaultPrompt": [
+          "Tailor my resume to this job posting",
+          "Find openings that fit my experience",
+          "Help me prepare for my interview"
+        ],
+        "brandColor": "#4CA650"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "career-adapter",
+  "displayName": "Career Adapter",
+  "version": "0.1.0",
+  "description": "Job search help built on Career Adapter: tailor your resume to each posting, find openings that fit your saved career details, prepare for interviews and write follow-ups.",
+  "author": {
+    "name": "Career Adapter",
+    "url": "https://www.careeradapter.ai"
+  },
+  "license": "Proprietary",
+  "privacyPolicyUrl": "https://www.careeradapter.ai/privacy-policy"
+}

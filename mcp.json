@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "career-adapter": {
+      "type": "streamable-http",
+      "url": "https://mcp.careeradapter.ai/mcp-openai/",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.careeradapter.ai/oauth/mcp-facade/openai/authorize",
+            "tokenUrl": "https://careeradapter.scalekit.com/resources/res_120719043878454555/oauth/token",
+            "registrationUrl": "https://careeradapter.scalekit.com/api/v1/resources/res_120719043878454555/clients:register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
