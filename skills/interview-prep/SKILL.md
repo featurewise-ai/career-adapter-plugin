@@ -15,7 +15,7 @@ description: Prepares the user for a job interview using a Career Adapter interv
 - If it failed and `can_retry` is true, offer to try again once.
 
 ## 3. Present it
-- When ready, the brief comes back as a short summary: show it as written, including the `brief_url` link where the full brief is saved to view or print. Don't paste the whole brief into the chat.
+- When ready, the brief comes back as a short summary: show it as written, including the `brief_url` PDF download of the full brief (valid for 24 hours). Don't paste the whole brief into the chat.
 - Company facts: state each with its source link. Don't add facts from memory.
 - Likely themes: describe them as likely topics, not the exact questions the company asks.
 - If the brief is a preview, relay `plan_notice` once. Share `upgrade_url` only if it was returned.
