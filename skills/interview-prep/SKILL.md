@@ -15,13 +15,14 @@ description: Prepares the user for a job interview using a Career Adapter interv
 - If it failed and `can_retry` is true, offer to try again once.
 
 ## 3. Present it
-- Company snapshot: state each fact with its source link. Don't add facts from memory.
-- Likely themes: describe them as likely topics, not the exact questions the company asks. Show how the user's own evidence answers each.
-- Gaps to prepare and questions to ask.
+- When ready, the brief comes back as a short summary: show it as written, including the `brief_url` link where the full brief is saved to view or print. Don't paste the whole brief into the chat.
+- Company facts: state each with its source link. Don't add facts from memory.
+- Likely themes: describe them as likely topics, not the exact questions the company asks.
 - If the brief is a preview, relay `plan_notice` once. Share `upgrade_url` only if it was returned.
 
 ## 4. Practise
-- Offer practice: ask one question at a time drawn from the themes, wait for the answer, then give short, specific feedback grounded in the user's resume.
+- Offer practice. Call `get_interview_brief` with a `section` (`themes`, `gaps`, `questions` or `company`) to get just what you need.
+- Ask one question at a time drawn from the themes, wait for the answer, then give short, specific feedback grounded in the user's resume.
 - If the user shares a new achievement or number, offer to add it to their resume with `submit_feedback`. Never add it without their agreement.
 
 ## Rules

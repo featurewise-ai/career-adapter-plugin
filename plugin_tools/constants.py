@@ -48,6 +48,7 @@ KNOWN_TOOL_FIELDS = frozenset(
         "upgrade_url",
         "qa_eligibility",
         "can_retry",
+        "brief_url",
         "job_url_not_accessible",
     }
 )
